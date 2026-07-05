@@ -1,0 +1,29 @@
+{
+  "partialSearch": {
+    "name": "manc",
+    "minResults": 2
+  },
+  "berlin": {
+    "name": "Berlin",
+    "expectedName": "Berlin",
+    "locationId": 2950159
+  },
+  "chamonix": {
+    "name": "Chamonix",
+    "expectedName": "Chamonix",
+    "locationId": 3038261
+  },
+  "manchester": {
+    "name": "Manchester",
+    "expectedName": "Manchester",
+    "locationId": 2643123
+  },
+  "berlinLowercase": {
+    "name": "berlin",
+    "expectedName": "Berlin"
+  },
+  "e2ePlace": {
+    "name": "Manchester",
+    "locationId": 2643123
+  }
+}

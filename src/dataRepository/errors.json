@@ -1,0 +1,21 @@
+{
+  "misspelledCity": {
+    "name": "Manchster",
+    "status": 404
+  },
+  "singleCharacterSearch": {
+    "name": "a",
+    "status": 400
+  },
+  "blankSearch": {
+    "status": 400
+  },
+  "outdatedLocationId": {
+    "locationId": 1847293645,
+    "status": 404
+  },
+  "tamperedLocationId": {
+    "locationId": "abc",
+    "status": 400
+  }
+}

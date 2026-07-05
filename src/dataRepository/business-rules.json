@@ -1,0 +1,19 @@
+{
+  "skiing": {
+    "activityName": "Skiing",
+    "highRankWhenReasoningContains": ["snow", "cold"],
+    "lowRankWhenReasoningContains": ["warm", "no snow"]
+  },
+  "surfing": {
+    "activityName": "Surfing",
+    "highRankWhenReasoningContains": ["wind"]
+  },
+  "outdoor": {
+    "activityName": "Outdoor Sightseeing",
+    "highRankWhenReasoningContains": ["clear", "mild"]
+  },
+  "indoor": {
+    "activityName": "Indoor Sightseeing",
+    "highRankWhenReasoningContains": ["rain", "storm"]
+  }
+}
